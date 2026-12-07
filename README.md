@@ -163,19 +163,18 @@ business ideas into meaningful technology products.
 
 ---
 
+
 ### 🎨 Creative Design & Multimedia
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=ai,ps,ae,pr&theme=dark" alt="Adobe Creative Tools" />
-
-<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lightroom/lightroom-original.svg" alt="Adobe Lightroom" />
+<img src="https://api.iconify.design/logos/adobe-lightroom.svg" width="48" height="48" alt="Adobe Lightroom" />
 </p>
-
-![Lightroom](https://img.shields.io/badge/Adobe_Lightroom-001E36?style=for-the-badge&logo=adobelightroom&logoColor=31A8FF)
 
 `Adobe Illustrator` `Adobe Photoshop`
 `Adobe After Effects` `Adobe Premiere Pro`
 `Adobe Lightroom`
+
 
 ---
 
